@@ -14,133 +14,44 @@
 
 I'm a Front-End Developer at [CrocoIT](https://crocoit.com) in Cairo. I build e-commerce and education products with React.js, Next.js and Magento 2, own the UX when there is no designer on the project, and take every release through to production.
 
-## Live in production
+<br>
 
-Six client products. The code is private, the sites are public.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-production-dark.webp"><img src="assets/head-production-light.webp" alt="Live in production: six client products. The code is private, the sites are public." width="100%"></picture>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://online.spc-eg.com/en"><img src="assets/spc.webp" alt="SPC Online Academy home page" width="100%"></a>
-      <h3>SPC Online Academy</h3>
-      Medical-course platform. Component library and page architecture built from scratch.<br><br>
-      <code>Next.js</code> <code>React.js</code> <code>REST</code> <code>SSR</code><br>
-      <b>95</b> mobile Lighthouse performance · 1.1s LCP · 0 CLS
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://fozdoc.com/en"><img src="assets/fozdoc.webp" alt="FozDoc home page" width="100%"></a>
-      <h3>FozDoc</h3>
-      Bilingual skincare store with an in-browser AI skin scan that turns a selfie into a routine.<br><br>
-      <code>Next.js</code> <code>React.js</code> <code>Magento 2</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://almasrypharmacy.com"><img src="assets/almasry.webp" alt="Almasry Pharmacy home page" width="100%"></a>
-      <h3>Almasry Pharmacy</h3>
-      Pharmacy storefront as a Progressive Web App, with offline support and push notifications.<br><br>
-      <code>Magento 2</code> <code>React.js</code> <code>PWA</code><br>
-      <b>98</b> mobile Lighthouse performance
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://alsannat.com"><img src="assets/alsannat.webp" alt="Alsannat home page" width="100%"></a>
-      <h3>Alsannat</h3>
-      Luggage store on Magento 2, delivered as a Progressive Web App.<br><br>
-      <code>Magento 2</code> <code>React.js</code> <code>GraphQL</code><br>
-      <b>96</b> mobile Lighthouse performance
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://crocoit.com"><img src="assets/crocoit.webp" alt="CrocoIT company website" width="100%"></a>
-      <h3>CrocoIT</h3>
-      Bilingual (English and Arabic) company website: services, case studies, products and blog.<br><br>
-      <code>Next.js</code> <code>React</code> <code>Tailwind CSS</code><br>
-      <b>98</b> mobile Lighthouse performance
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://etlala.sa"><img src="assets/etlala.webp" alt="Etlala home page" width="100%"></a>
-      <h3>Etlala</h3>
-      Custom Magento 2 storefront themes, tailored to a fashion brand's identity.<br><br>
-      <code>Magento 2</code> <code>GraphQL</code>
-    </td>
-  </tr>
-</table>
+<p><a href="https://online.spc-eg.com/en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-spc-dark.webp"><img src="assets/card-spc-light.webp" alt="SPC Online Academy: medical-course platform. Next.js, React.js, REST APIs, SSR. Mobile Lighthouse performance 95, LCP 1.1s, CLS 0." width="100%"></picture></a><a href="https://fozdoc.com/en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-fozdoc-dark.webp"><img src="assets/card-fozdoc-light.webp" alt="FozDoc: bilingual skincare store with an in-browser AI skin scan. Next.js, React.js, Magento 2." width="50%"></picture></a><a href="https://almasrypharmacy.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-almasry-dark.webp"><img src="assets/card-almasry-light.webp" alt="Almasry Pharmacy: pharmacy storefront as a Progressive Web App. Magento 2, React.js, PWA. Mobile Lighthouse performance 98." width="50%"></picture></a><a href="https://alsannat.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-alsannat-dark.webp"><img src="assets/card-alsannat-light.webp" alt="Alsannat: luggage store on Magento 2, delivered as a Progressive Web App. Magento 2, React.js, GraphQL. Mobile Lighthouse performance 96." width="50%"></picture></a><a href="https://etlala.sa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-etlala-dark.webp"><img src="assets/card-etlala-light.webp" alt="Etlala: custom Magento 2 storefront themes for a fashion brand. Magento 2, GraphQL." width="50%"></picture></a><a href="https://crocoit.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-crocoit-dark.webp"><img src="assets/card-crocoit-light.webp" alt="CrocoIT: company website in English and Arabic. Next.js, React, Tailwind CSS. Mobile Lighthouse performance 98." width="100%"></picture></a></p>
 
-Performance scores are launch audits, shown where one exists. The full case studies are on [my portfolio](https://mazen323.github.io/Mazen-Portfolio/#projects).
+<sub>Every card opens the live site. Performance scores are launch audits, shown where one exists. Full case studies are on <a href="https://mazen323.github.io/Mazen-Portfolio/#projects">my portfolio</a>.</sub>
 
-## What I work with
+<br><br>
 
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-141412?style=for-the-badge&logo=javascript&logoColor=d4ff3a" alt="JavaScript">
-  <img src="https://img.shields.io/badge/TypeScript-141412?style=for-the-badge&logo=typescript&logoColor=d4ff3a" alt="TypeScript">
-  <img src="https://img.shields.io/badge/React-141412?style=for-the-badge&logo=react&logoColor=d4ff3a" alt="React">
-  <img src="https://img.shields.io/badge/Next.js-141412?style=for-the-badge&logo=nextdotjs&logoColor=d4ff3a" alt="Next.js">
-  <img src="https://img.shields.io/badge/Redux-141412?style=for-the-badge&logo=redux&logoColor=d4ff3a" alt="Redux">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-141412?style=for-the-badge&logo=tailwindcss&logoColor=d4ff3a" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Magento_2-141412?style=for-the-badge&logo=magento&logoColor=d4ff3a" alt="Magento 2">
-  <img src="https://img.shields.io/badge/PWA-141412?style=for-the-badge&logo=pwa&logoColor=d4ff3a" alt="Progressive Web Apps">
-  <img src="https://img.shields.io/badge/GraphQL-141412?style=for-the-badge&logo=graphql&logoColor=d4ff3a" alt="GraphQL">
-  <img src="https://img.shields.io/badge/Git-141412?style=for-the-badge&logo=git&logoColor=d4ff3a" alt="Git">
-  <img src="https://img.shields.io/badge/Figma-141412?style=for-the-badge&logo=figma&logoColor=d4ff3a" alt="Figma">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-stack-dark.webp"><img src="assets/head-stack-light.webp" alt="What I work with" width="100%"></picture>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.webp"><img src="assets/toolbox-light.webp" alt="Core: React.js, Next.js, JavaScript, TypeScript, Redux. Commerce: Magento 2, PWA, GraphQL, REST APIs. Craft: Tailwind CSS, Figma, Git. Also mine on a project: user flows and UX, server-side rendering, accessibility, SEO, deployment." width="100%"></picture></p>
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-profile-dark.webp"><img src="assets/head-profile-light.webp" alt="On this profile: open source and practice builds" width="100%"></picture>
+
+<p><a href="https://mazen323.github.io/Mazen-Portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.webp"><img src="assets/portfolio-light.webp" alt="Mazen-Portfolio: my portfolio, built with React. English and Arabic from one build, light and dark themes, and Volt, a chat guide that answers questions about my work." width="100%"></picture></a></p>
+
+<sub><a href="https://mazen323.github.io/Mazen-Portfolio/"><b>Open the site</b></a> &nbsp;·&nbsp; <a href="https://github.com/mazen323/Mazen-Portfolio">Read the code</a></sub>
+
+<br><br>
+
+**Earlier practice builds** in plain JavaScript, from 2023. Each card opens its live demo.
+
+<p><a href="https://mazen323.github.io/yummy-project/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mini-yummy-dark.webp"><img src="assets/mini-yummy-light.webp" alt="Yummy: recipe explorer on a public API" width="33.3%"></picture></a><a href="https://mazen323.github.io/Game-over/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mini-game-over-dark.webp"><img src="assets/mini-game-over-light.webp" alt="Game Over: free-to-play games catalogue" width="33.3%"></picture></a><a href="https://mazen323.github.io/weather-App/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mini-weather-dark.webp"><img src="assets/mini-weather-light.webp" alt="Weather: three-day forecast for any city" width="33.3%"></picture></a><a href="https://mazen323.github.io/Quiz/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mini-quiz-dark.webp"><img src="assets/mini-quiz-light.webp" alt="Quiz App: a quiz you configure yourself" width="33.3%"></picture></a><a href="https://mazen323.github.io/Book-store/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mini-book-store-dark.webp"><img src="assets/mini-book-store-light.webp" alt="Book Store: responsive shop landing page" width="33.3%"></picture></a><a href="https://mazen323.github.io/CRUD-Syestem/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mini-crud-dark.webp"><img src="assets/mini-crud-light.webp" alt="CRUD System: product manager in the browser" width="33.3%"></picture></a></p>
+
+<sub>Code: <a href="https://github.com/mazen323/yummy-project">Yummy</a> &nbsp;·&nbsp; <a href="https://github.com/mazen323/Game-over">Game Over</a> &nbsp;·&nbsp; <a href="https://github.com/mazen323/weather-App">Weather</a> &nbsp;·&nbsp; <a href="https://github.com/mazen323/Quiz">Quiz App</a> &nbsp;·&nbsp; <a href="https://github.com/mazen323/Book-store">Book Store</a> &nbsp;·&nbsp; <a href="https://github.com/mazen323/CRUD-Syestem">CRUD System</a></sub>
+
+<br><br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-contact-dark.webp"><img src="assets/head-contact-light.webp" alt="Get in touch" width="100%"></picture>
+
+<p><a href="mailto:mazen.ahmed.dev@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.webp"><img src="assets/contact-light.webp" alt="Got a product that should load fast? Email me at mazen.ahmed.dev@gmail.com" width="100%"></picture></a></p>
+
+<p align="center">
+  <a href="mailto:mazen.ahmed.dev@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/mazen-elbardan">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://mazen323.github.io/Mazen-Portfolio/#resume">One-page résumé</a>
 </p>
-
-Also mine on a project: user flows and UX, server-side rendering, accessibility, SEO, and production deployment.
-
-## On this profile
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/mazen323/Mazen-Portfolio"><img src="assets/portfolio.webp" alt="My portfolio, dark theme" width="100%"></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/mazen323/Mazen-Portfolio">Mazen-Portfolio</a></h3>
-      My portfolio, built with React. English and Arabic (right to left) from one build, light and dark themes, and <b>Volt</b>: a chat guide that answers questions about my work from the site's own data, with an optional free AI model behind it.<br><br>
-      <a href="https://mazen323.github.io/Mazen-Portfolio/"><b>Open the site</b></a> · <a href="https://github.com/mazen323/Mazen-Portfolio">Code</a>
-    </td>
-  </tr>
-</table>
-
-**Earlier practice builds** in plain JavaScript, from 2023. Each one has a live demo.
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://mazen323.github.io/yummy-project/"><img src="assets/yummy.webp" alt="Yummy" width="100%"></a>
-      <b>Yummy</b><br>Recipe explorer on a public API<br>
-      <a href="https://mazen323.github.io/yummy-project/">Demo</a> · <a href="https://github.com/mazen323/yummy-project">Code</a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://mazen323.github.io/Game-over/"><img src="assets/game-over.webp" alt="Game Over" width="100%"></a>
-      <b>Game Over</b><br>Free-to-play games catalogue<br>
-      <a href="https://mazen323.github.io/Game-over/">Demo</a> · <a href="https://github.com/mazen323/Game-over">Code</a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://mazen323.github.io/weather-App/"><img src="assets/weather.webp" alt="Weather" width="100%"></a>
-      <b>Weather</b><br>Three-day forecast for any city<br>
-      <a href="https://mazen323.github.io/weather-App/">Demo</a> · <a href="https://github.com/mazen323/weather-App">Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://mazen323.github.io/Quiz/"><img src="assets/quiz.webp" alt="Quiz App" width="100%"></a>
-      <b>Quiz App</b><br>A quiz you configure yourself<br>
-      <a href="https://mazen323.github.io/Quiz/">Demo</a> · <a href="https://github.com/mazen323/Quiz">Code</a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://mazen323.github.io/Book-store/"><img src="assets/book-store.webp" alt="Book Store" width="100%"></a>
-      <b>Book Store</b><br>Responsive shop landing page<br>
-      <a href="https://mazen323.github.io/Book-store/">Demo</a> · <a href="https://github.com/mazen323/Book-store">Code</a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://mazen323.github.io/CRUD-Syestem/"><img src="assets/crud.webp" alt="CRUD System" width="100%"></a>
-      <b>CRUD System</b><br>Product manager in the browser<br>
-      <a href="https://mazen323.github.io/CRUD-Syestem/">Demo</a> · <a href="https://github.com/mazen323/CRUD-Syestem">Code</a>
-    </td>
-  </tr>
-</table>
-
-## Get in touch
-
-Email is the fastest: [mazen.ahmed.dev@gmail.com](mailto:mazen.ahmed.dev@gmail.com). My one-page résumé is on [the portfolio](https://mazen323.github.io/Mazen-Portfolio/#resume).

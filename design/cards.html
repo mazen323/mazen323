@@ -1,0 +1,185 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- Source for the images in ../assets. Rendered by build.js, once per theme. -->
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0c0a;--el:#141412;--el2:#1b1b18;--tx:#f1eee6;--tx2:#a9a69c;--mut:#8f8c82;--acc:#d4ff3a;--fill:#d4ff3a;--on:#0c0c0a;--o:#ff6a3d;--line:rgba(241,238,230,.12);--dot:rgba(241,238,230,.09);--hl:rgba(212,255,58,.22);--ring:rgba(241,238,230,.12);--shade:rgba(0,0,0,.45)}
+.light{--bg:#f2efe7;--el:#faf8f3;--el2:#f2efe7;--tx:#161613;--tx2:#4a4943;--mut:#625f57;--acc:#4a6b00;--fill:#c8f520;--on:#12120f;--o:#d9481c;--line:rgba(22,22,19,.16);--dot:rgba(22,22,19,.10);--hl:rgba(110,150,0,.24);--ring:rgba(22,22,19,.14);--shade:rgba(22,22,19,.14)}
+*{box-sizing:border-box;margin:0}
+html,body{background:transparent}
+body{width:846px;color:var(--tx);font-family:Manrope,sans-serif;-webkit-font-smoothing:antialiased}
+.mono{font-family:"JetBrains Mono",monospace}
+.shot{padding:6px;display:block}
+.w100{width:846px}.w50{width:423px}.w33{width:282px}
+
+/* Section header */
+.head{display:flex;align-items:center;gap:14px;height:44px}
+.head .no{font:600 12px/1 "JetBrains Mono";letter-spacing:.08em;background:var(--fill);color:var(--on);border:1.5px solid var(--tx);border-radius:8px;padding:7px 9px;box-shadow:3px 3px 0 var(--tx)}
+.head h2{font:800 27px/1 "Bricolage Grotesque";letter-spacing:-.03em;white-space:nowrap}
+.head .rule{flex:1;height:0;border-top:1.5px dashed var(--line)}
+.head .note{font:500 11.5px/1 "JetBrains Mono";letter-spacing:.08em;text-transform:uppercase;color:var(--mut);white-space:nowrap}
+
+/* Card shell */
+.card{position:relative;background:var(--el);border:1.5px solid var(--line);border-radius:20px;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--dot) 1px,transparent 1px);background-size:18px 18px;-webkit-mask-image:linear-gradient(200deg,#000 0%,transparent 45%);mask-image:linear-gradient(200deg,#000 0%,transparent 45%)}
+.card>*{position:relative}
+
+/* Browser frame */
+.win{border:1.5px solid var(--line);border-radius:12px;overflow:hidden;background:var(--el2);box-shadow:0 14px 30px -14px var(--shade)}
+.win .bar{height:24px;display:flex;align-items:center;gap:5px;padding:0 10px;border-bottom:1.5px solid var(--line)}
+.win .bar i{width:7px;height:7px;border-radius:50%;background:var(--ring)}
+.win .bar i:first-child{background:var(--o)}
+.win .bar span{margin-left:8px;font:500 10px/1 "JetBrains Mono";color:var(--mut);letter-spacing:.02em}
+.win img{display:block;width:100%;object-fit:cover;object-position:top}
+
+.meta{display:flex;align-items:center;gap:10px;font:500 11px/1 "JetBrains Mono";letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.meta b{color:var(--o);font-weight:600}
+.name{font-family:"Bricolage Grotesque";font-weight:800;letter-spacing:-.03em}
+.sum{color:var(--tx2);font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font:500 11px/1 "JetBrains Mono";padding:6px 9px;border:1.5px solid var(--line);border-radius:999px;color:var(--tx);background:var(--el2)}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1.5px dashed var(--line)}
+.score{display:flex;align-items:center;gap:10px}
+.score svg{flex:none}
+.score .lab{font:500 10.5px/1.35 "JetBrains Mono";letter-spacing:.05em;text-transform:uppercase;color:var(--mut)}
+.score .lab b{display:block;color:var(--tx);font-weight:600}
+.live{display:flex;align-items:center;gap:8px;font:500 10.5px/1 "JetBrains Mono";letter-spacing:.08em;text-transform:uppercase;color:var(--tx2)}
+.live i{width:9px;height:9px;border-radius:50%;background:var(--fill);border:1.5px solid var(--tx)}
+.go{font:600 11.5px/1 "JetBrains Mono";color:var(--acc);white-space:nowrap}
+
+/* Wide client card */
+.wide{display:grid;grid-template-columns:452px 1fr;gap:24px;padding:18px;height:286px}
+.wide .win img{height:222px}
+.wide .txt{display:flex;flex-direction:column;padding:4px 4px 0 0}
+.wide .name{font-size:32px;line-height:36px;margin:12px 0 8px}
+.wide .sum{font-size:14.5px;line-height:22px}
+.wide .chips{margin-top:14px}
+.wide .foot{margin-top:auto;padding-top:12px}
+
+/* Half client card */
+.half{padding:14px;height:426px;display:flex;flex-direction:column}
+.half .win img{height:174px}
+.half .meta{margin-top:16px;font-size:10.5px}
+.half .name{font-size:25px;line-height:30px;margin:10px 0 6px}
+.half .sum{font-size:13.5px;line-height:20px}
+.half .chips{margin-top:12px}
+.half .foot{margin-top:auto;padding-top:12px}
+.half .txt{padding:0 4px;display:flex;flex-direction:column;flex:1}
+
+/* Toolbox */
+.tool{padding:6px 22px}
+.tool .row{display:grid;grid-template-columns:150px 1fr;align-items:center;padding:15px 0;border-top:1.5px dashed var(--line)}
+.tool .row:first-child{border-top:0}
+.tool .k{font:500 11px/1 "JetBrains Mono";letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.tool .k b{color:var(--o);font-weight:600;margin-right:8px}
+.tool .chips span{font-size:12.5px;padding:8px 12px}
+.tool .chips span.on{background:var(--fill);color:var(--on);border-color:var(--tx);font-weight:600}
+.tool .chips.soft span{border-style:dashed;background:transparent;color:var(--tx2)}
+
+/* Portfolio feature */
+.feat{display:grid;grid-template-columns:1fr 430px;gap:24px;padding:22px 18px 22px 26px;height:336px}
+.feat .txt{display:flex;flex-direction:column}
+.feat .name{font-size:34px;line-height:38px;margin:14px 0 10px}
+.feat .name mark{background:linear-gradient(transparent 60%,var(--hl) 60%);color:inherit}
+.feat .sum{font-size:14.5px;line-height:22px}
+.feat .sum b{color:var(--tx);font-weight:700}
+.feat .chips{margin-top:14px}
+.feat .cta{margin-top:auto;display:flex;align-items:center;gap:14px}
+.btn{font:600 12.5px/1 "JetBrains Mono";padding:11px 16px;border-radius:999px;background:var(--fill);color:var(--on);border:1.5px solid var(--tx);box-shadow:4px 4px 0 var(--tx)}
+.feat .win{align-self:center}
+.feat .win img{height:auto}
+
+/* Practice card */
+.mini{height:266px;display:flex;flex-direction:column}
+.mini img{display:block;width:100%;height:158px;object-fit:cover;object-position:top;border-bottom:1.5px solid var(--line)}
+.mini .txt{padding:13px 15px 14px;display:flex;flex-direction:column;flex:1}
+.mini .name{font-size:19px;line-height:22px}
+.mini .sum{font-size:12.5px;line-height:18px;margin-top:5px}
+.mini .foot{border:0;margin-top:auto}
+.mini .tag{font:500 10px/1 "JetBrains Mono";letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.mini .go{font-size:10.5px}
+
+/* Contact */
+.cta-card{background:var(--fill);color:var(--on);border:1.5px solid var(--tx);border-radius:20px;padding:30px 34px;display:flex;align-items:center;justify-content:space-between;gap:24px;position:relative;overflow:hidden;margin:0 6px 6px 0;box-shadow:6px 6px 0 var(--tx)}
+.cta-card::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(12,12,10,.16) 1px,transparent 1px);background-size:18px 18px;-webkit-mask-image:linear-gradient(110deg,transparent 40%,#000 100%);mask-image:linear-gradient(110deg,transparent 40%,#000 100%)}
+.cta-card>*{position:relative}
+.cta-card .k{font:600 11px/1 "JetBrains Mono";letter-spacing:.1em;text-transform:uppercase;opacity:.7}
+.cta-card h3{font:800 34px/38px "Bricolage Grotesque";letter-spacing:-.035em;margin-top:12px}
+.cta-card p{font:600 14px/22px Manrope;margin-top:8px;opacity:.78}
+.cta-card .mail{font:600 14px/1 "JetBrains Mono";background:var(--on);color:#f1eee6;padding:15px 20px;border-radius:999px;white-space:nowrap}
+.cta-card .mail em{font-style:normal;color:#d4ff3a;margin-left:8px}
+</style>
+</head>
+<body>
+<script>
+const ring = (n) => {
+  const r = 17, c = 2 * Math.PI * r;
+  return `<svg width="42" height="42" viewBox="0 0 42 42"><circle cx="21" cy="21" r="${r}" fill="none" stroke="var(--ring)" stroke-width="3.5"/><circle cx="21" cy="21" r="${r}" fill="none" stroke="var(--acc)" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="${(c * n) / 100} ${c}" transform="rotate(-90 21 21)"/><text x="21" y="26" text-anchor="middle" font-family="Bricolage Grotesque" font-weight="800" font-size="14.5" fill="var(--tx)">${n}</text></svg>`;
+};
+const win = (src, url) => `<div class="win"><div class="bar"><i></i><i></i><i></i><span>${url}</span></div><img src="src/${src}.webp" data-themed="${src.includes("home") ? 1 : ""}"></div>`;
+const chips = (a) => `<div class="chips">${a.map((c) => `<span>${c}</span>`).join("")}</div>`;
+const foot = (p) => `<div class="foot">${p.score ? `<div class="score">${ring(p.score)}<div class="lab"><b>Lighthouse performance</b>${p.extra || "Mobile · launch audit"}</div></div>` : `<div class="live"><i></i>Live in production</div>`}<span class="go">Visit ↗</span></div>`;
+
+const clients = [
+  { id: "spc", no: "01", wide: 1, cat: "Education · Medical courses", name: "SPC Online Academy", url: "online.spc-eg.com", sum: "Medical-course platform. I built the component library and the page architecture from scratch.", chips: ["Next.js", "React.js", "REST APIs", "SSR"], score: 95, extra: "Mobile · LCP 1.1s · CLS 0" },
+  { id: "fozdoc", no: "02", cat: "E-commerce · AI skin analysis", name: "FozDoc", url: "fozdoc.com", sum: "Bilingual skincare store with an in-browser AI skin scan that turns a selfie into a routine.", chips: ["Next.js", "React.js", "Magento 2"] },
+  { id: "almasry", no: "03", cat: "E-commerce · Pharmacy PWA", name: "Almasry Pharmacy", url: "almasrypharmacy.com", sum: "Pharmacy storefront as a Progressive Web App, with offline support and push notifications.", chips: ["Magento 2", "React.js", "PWA"], score: 98 },
+  { id: "alsannat", no: "04", cat: "E-commerce · Magento PWA", name: "Alsannat", url: "alsannat.com", sum: "Luggage store on Magento 2, delivered as a Progressive Web App.", chips: ["Magento 2", "React.js", "GraphQL"], score: 96 },
+  { id: "etlala", no: "05", cat: "E-commerce · Fashion", name: "Etlala", url: "etlala.sa", sum: "Custom Magento 2 storefront themes, tailored to a fashion brand's identity.", chips: ["Magento 2", "GraphQL"] },
+  { id: "crocoit", no: "06", wide: 1, cat: "Corporate · Bilingual EN / AR", name: "CrocoIT", url: "crocoit.com", sum: "Company website in English and Arabic: services, case studies, products and blog.", chips: ["Next.js", "React", "Tailwind CSS"], score: 98 },
+];
+const minis = [
+  { id: "yummy", name: "Yummy", sum: "Recipe explorer on a public API", tag: "JS · API" },
+  { id: "game-over", name: "Game Over", sum: "Free-to-play games catalogue", tag: "JS · API" },
+  { id: "weather", name: "Weather", sum: "Three-day forecast for any city", tag: "JS · API" },
+  { id: "quiz", name: "Quiz App", sum: "A quiz you configure yourself", tag: "JS · OOP" },
+  { id: "book-store", name: "Book Store", sum: "Responsive shop landing page", tag: "HTML · CSS" },
+  { id: "crud", name: "CRUD System", sum: "Product manager in the browser", tag: "JS · Storage" },
+];
+const heads = [
+  ["production", "01", "Live in production", "6 client products · private code, public sites"],
+  ["stack", "02", "What I work with", "The stack, day to day"],
+  ["profile", "03", "On this profile", "Open source · practice builds"],
+  ["contact", "04", "Get in touch", "Cairo · UTC+2"],
+];
+
+let h = "";
+for (const [id, no, t, note] of heads)
+  h += `<div class="shot w100" data-name="head-${id}"><div class="head"><span class="no">${no}</span><h2>${t}</h2><span class="rule"></span><span class="note">${note}</span></div></div>`;
+
+for (const p of clients) {
+  const txt = `<div class="txt"><div class="meta"><b>${p.no}</b><span>${p.cat}</span></div><div class="name">${p.name}</div><p class="sum">${p.sum}</p>${chips(p.chips)}${foot(p)}</div>`;
+  h += `<div class="shot ${p.wide ? "w100" : "w50"}" data-name="card-${p.id}"><div class="card ${p.wide ? "wide" : "half"}">${win(p.id, p.url)}${txt}</div></div>`;
+}
+
+h += `<div class="shot w100" data-name="toolbox"><div class="card tool">
+  <div class="row"><div class="k"><b>A</b>Core</div><div class="chips"><span class="on">React.js</span><span class="on">Next.js</span><span>JavaScript</span><span>TypeScript</span><span>Redux</span></div></div>
+  <div class="row"><div class="k"><b>B</b>Commerce</div><div class="chips"><span class="on">Magento 2</span><span>PWA</span><span>GraphQL</span><span>REST APIs</span></div></div>
+  <div class="row"><div class="k"><b>C</b>Craft</div><div class="chips"><span>Tailwind CSS</span><span>Figma</span><span>Git</span></div></div>
+  <div class="row"><div class="k"><b>D</b>Also mine</div><div class="chips soft"><span>User flows &amp; UX</span><span>Server-side rendering</span><span>Accessibility</span><span>SEO</span><span>Deployment</span></div></div>
+</div></div>`;
+
+h += `<div class="shot w100" data-name="portfolio"><div class="card feat">
+  <div class="txt"><div class="meta"><b>★</b><span>Open source · React</span></div>
+  <div class="name"><mark>Mazen-Portfolio</mark></div>
+  <p class="sum">English and Arabic (right to left) from one build, light and dark themes, and <b>Volt</b>: a chat guide that answers questions about my work, with a free AI model behind it.</p>
+  ${chips(["React", "EN / AR · RTL", "Light / Dark"])}
+  <div class="cta"><span class="btn">Open the site ↗</span></div></div>
+  ${win("home-dark", "mazen323.github.io/Mazen-Portfolio")}
+</div></div>`;
+
+for (const m of minis)
+  h += `<div class="shot w33" data-name="mini-${m.id}"><div class="card mini"><img src="src/${m.id}.webp"><div class="txt"><div class="name">${m.name}</div><p class="sum">${m.sum}</p><div class="foot"><span class="tag">${m.tag}</span><span class="go">Demo ↗</span></div></div></div></div>`;
+
+h += `<div class="shot w100" data-name="contact"><div class="cta-card"><div><div class="k">Open to conversations</div><h3>Got a product that should load fast?</h3><p>Email is the fastest way to reach me.</p></div><div class="mail">mazen.ahmed.dev@gmail.com<em>↗</em></div></div></div>`;
+
+document.body.innerHTML = h;
+window.setTheme = (t) => {
+  document.documentElement.classList.toggle("light", t === "light");
+  document.querySelectorAll("img[data-themed='1']").forEach((i) => (i.src = `src/home-${t}.webp`));
+};
+</script>
+</body>
+</html>
